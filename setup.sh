@@ -72,7 +72,7 @@ setup_main() {
 		git -C $dotfilesDir pull
 	else
 		echo "Cloning dotfiles into $dotfilesDir"
-		git clone https://github.com/lenkite/dotfiles $dotfilesDir
+		git clone https://github.com/elankath/dotfiles $dotfilesDir
 	fi
 
 	echo "Dotfiles Dir: $dotfilesDir"
@@ -371,7 +371,7 @@ setup_vim() {
 	[[ -d $nvimCache ]] && echo "deleting $nvimCache.." && rm -rf $nvimCache
 
 	echo "Installing Astronvim.."
-	git clone https://github.com/lenkite/astronvim-template ~/.config/nvim
+	git clone https://github.com/elankath/astronvim-template ~/.config/nvim
 
 	nvim --headless +"LspInstall pyright" +"LspInstall gopls" +"LspInstall bashls" +"LspInstall typos_lsp"  +"TSUpdate vimdoc" +"q"
 	echo "-- setup_vim mostly done. Launch neovim to continue further."

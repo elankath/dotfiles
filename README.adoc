@@ -32,7 +32,7 @@ My cross-platform dotfiles (works on MacOS/Windows) that configures ZSH and neov
 Open a bash shell and execute the following commands:
 [source,shell]
 ----
-curl -sfL https://raw.github.com/lenkite/dotfiles/master/setup.sh | bash
+curl -sfL https://raw.github.com/elankath/dotfiles/master/setup.sh | bash
 ----
 
 

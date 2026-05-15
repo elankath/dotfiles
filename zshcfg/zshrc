@@ -277,6 +277,7 @@ post_hacks() {
   if [[ -x "$(command -v zoxide)" ]]; then
     eval "$(zoxide init zsh)"
   fi
+  [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 }
 
 
@@ -290,5 +291,3 @@ misc_alias() {
 
 
 main
-
-[ -f ~/.fzf.zsh ] && source ~/.fzf.zsh

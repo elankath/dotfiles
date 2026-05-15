@@ -17,7 +17,7 @@ grep \
 gzip \
 zoxide
 
-# search and parsing utilities
+# search, parsing, diff, merge utilities
 # -----------------------------------------
 brew install fd \
 jq \
@@ -26,7 +26,8 @@ ctags \
 the_silver_searcher \
 ripgrep \
 rga \
-poppler
+poppler \
+meld
 
 # fortune-cookie-generator for some fun
 # -----------------------------------------
@@ -76,6 +77,7 @@ trash \
 htop \
 bat \
 tmux \
+curl \
 fzf \
 derlin/bitdowntoc/bitdowntoc
 
@@ -148,11 +150,7 @@ fonts_list=(
   font-ubuntu-nerd-font
   font-victor-mono-nerd-font
 )
-
-for font in "${fonts_list[@]}"
-do
-  brew install --cask "$font"
-done
+brew install --cask "${fonts_list[@]}"
 
 # remove outdated versions
 brew cleanup

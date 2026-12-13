@@ -62,6 +62,10 @@ nmap <Leader>Gc :action GenerateConstructor<CR>
 "surround
 set surround
 
+" Completion
+imap <C-n> <Action>(HippieCompletion)
+imap <C-p> <Action>(HippieBackwardCompletion)
+
 autocmd FileType css,html set iskeyword+=-
 
 packadd matchit

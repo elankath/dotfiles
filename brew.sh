@@ -152,5 +152,8 @@ fonts_list=(
 )
 brew install --cask "${fonts_list[@]}"
 
+# cloud sdk's
+brew install --cask gcloud-cli
+
 # remove outdated versions
 brew cleanup

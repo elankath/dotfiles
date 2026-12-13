@@ -22,9 +22,9 @@ main() {
   defenv_git
   defenv_r
   defenv_java
+  defenv_gcloud
   defenv_utils
   load_dotenv
-  #defenv_ctags
   manpath=( $dotfiles/man /usr/local/share/man /usr/share/man )
 }
 
@@ -108,6 +108,9 @@ load_dotpaths() {
   if [[ -d ~/.cargo/bin ]]; then
     path+=( ~/.cargo/bin )
   fi
+  if [[ -d ~/.docker/bin ]]; then
+    path+=( ~/.docker/bin )
+  fi
 
   # if [[ -d /usr/local/opt/awk/libexec/gnubin ]]; then 
   #   path=( /usr/local/opt/awk/libexec/gnubin path)
@@ -175,7 +178,6 @@ defenv_golang() {
       export PATH
     fi
   fi
-  export GODEBUG=x509sha1=1
 }
 
 defenv_android() {
@@ -211,6 +213,12 @@ defenv_java() {
       export PATH=$PATH:$JAVA_HOME/bin
     fi
   fi
+}
+
+defenv_gcloud() {
+    if [[ -d /opt/homebrew/share/google-cloud-sdk/bin ]]; then
+      export PATH="$PATH:/opt/homebrew/share/google-cloud-sdk/bin"
+    fi
 }
 
 defenv_r() {
